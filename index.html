@@ -314,7 +314,7 @@ html.introing,html.introing body{overflow:hidden}
  <g id="iwm" font-family="Montserrat,Arial,sans-serif" font-weight="800" fill="#f3e8d8"></g>
  <text id="itag" font-family="Roboto,Arial,sans-serif" font-weight="300" fill="#f3e8d8" opacity="0">ESPRESSO ✕ KITCHEN</text>
  <circle id="ipulse" r="8" fill="none" stroke="#ff5200" stroke-width="3" opacity="0"/>
- <g id="ibn" opacity="0"><circle r="58" fill="url(#ibnGl)"/><ellipse rx="22" ry="34" fill="url(#ibnG)" stroke="#ff8a3d" stroke-opacity=".5" stroke-width=".9"/><ellipse cx="-8" cy="-12" rx="5.5" ry="13" transform="rotate(14 -8 -12)" fill="#ffd2a0" opacity=".22"/><path id="ibnSlit" d="M0 -33C-8 -17 8 -4 0 8C-6 18 5 26 0 33" fill="none" stroke="#120702" stroke-width="4.6" stroke-linecap="round"/></g>
+ <g id="ibn" opacity="0"><circle r="58" fill="url(#ibnGl)"/><image href="bean.webp" x="-22.44" y="-34" width="44.88" height="68" preserveAspectRatio="none"/><path id="ibnSlit" d="M-1.15 -29.92L-1.33 -27.32L-1.45 -24.72L-1.52 -22.11L-1.53 -19.51L-1.47 -16.91L-1.36 -14.31L-1.19 -11.71L-0.98 -9.11L-0.73 -6.50L-0.45 -3.90L-0.15 -1.30L0.15 1.30L0.45 3.90L0.73 6.50L0.98 9.11L1.19 11.71L1.36 14.31L1.47 16.91L1.53 19.51L1.52 22.11L1.45 24.72L1.33 27.32L1.15 29.92" fill="none" stroke="#ff7a22" stroke-width="0.8" stroke-linecap="round" opacity="0"/></g>
 </g>
 <use id="iut" href="#iutDef" opacity="0"/>
 </g>
@@ -518,7 +518,7 @@ function letters(str,size,x,y,mid,par,ls){
 }
 function run(){
   var k=P?2.3:2.6,fk=P?1.35:1.15,dX=P?0:1,dY=P?1:0;
-  var arc=$('#iarc'),bar=$('#ibar'),bean=$('#ibean'),mk=$('#imk'),grid=$('#igrid'),cam=$('#icam'),tag=$('#itag'),cap=document.getElementById('icap'),wm=$('#iwm'),bn=$('#ibn'),pulse=$('#ipulse'),slit=$('#ibnSlit');
+  var arc=$('#iarc'),bar=$('#ibar'),bean=$('#ibean'),mk=$('#imk'),grid=$('#igrid'),cam=$('#icam'),tag=$('#itag'),cap=document.getElementById('icap'),wm=$('#iwm'),bn=$('#ibn'),pulse=$('#ipulse'),slit=$('#ibnSlit');(new Image()).src='bean.webp';
   var Y=function(y){return cy+(y-100)*k};
   // faint blueprint grid
   el('line',{x1:0,y1:cy,x2:W,y2:cy},grid);el('line',{x1:cx,y1:0,x2:cx,y2:H},grid);
@@ -602,7 +602,7 @@ function run(){
     .set(cam,{svgOrigin:bx+' '+by},9.6)
     .to(cam,{scale:S,x:cx-bx,y:cy-by,duration:1.5,ease:'power3.inOut'},9.6)
   // 7. the slit glows, cracks open and the page shows through (Coffee Breaks style)
-    .to(slit,{attr:{stroke:'#ff6a1a'},duration:.25},11)
+    .to(slit,{opacity:.85,duration:.3},10.95)
     .to(ck,{t:1,duration:1.3,ease:'power2.in',onUpdate:crack},11.25)
     .fromTo(hero,{scale:1.22,transformOrigin:'50% 50%'},{scale:1,duration:1.9,ease:'power3.out',clearProps:'transform'},11.25)
     .to(bits,{opacity:1,duration:.1,stagger:.02},11.35)
