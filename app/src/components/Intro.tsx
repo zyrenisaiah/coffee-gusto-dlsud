@@ -62,7 +62,7 @@ function run(){
   var bx=parseFloat(dotEl.getAttribute('x')),by=ty-fsz*.34,sB=.62*fsz/68;
   gsap.set(dotEl,{svgOrigin:bx+' '+by});
   gsap.set(bn,{x:bx,y:by,scale:0,svgOrigin:'0 0',opacity:0});
-  gsap.set(pulse,{attr:{cx:bx,cy:by}});
+  gsap.set(pulse,{attr:{cx:bx,cy:by},opacity:0});
   var tagx=P?cx:tx,tagy=P?ty+78:ty+fsz*.95+10;
   tag.setAttribute('x',tagx);tag.setAttribute('y',tagy);tag.setAttribute('font-size',30);tag.setAttribute('letter-spacing',10);tag.setAttribute('text-anchor',P?'middle':'start');
   // initial states
@@ -121,7 +121,7 @@ function run(){
     .to(dotEl,{scale:0,duration:.25,ease:'power2.in'},8.7)
     .set(bn,{opacity:1},8.8)
     .to(bn,{scale:sB,duration:.8,ease:'elastic.out(1.1,.45)'},8.8)
-    .fromTo(pulse,{attr:{r:8},opacity:.9,immediateRender:false},{attr:{r:fsz*1.4},opacity:0,duration:1,ease:'power2.out'},8.85)
+    .fromTo(pulse,{attr:{r:8},opacity:.9},{attr:{r:fsz*1.4},opacity:0,duration:1,ease:'power2.out',immediateRender:false},8.85)
   // 6. camera glides to the bean; the rest fades
     .to([mk,wm,tag,cap],{opacity:0,duration:.5,ease:'power1.in'},9.6)
     .to('#i_skip',{opacity:0,duration:.3},10)
