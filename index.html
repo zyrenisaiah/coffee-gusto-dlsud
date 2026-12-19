@@ -257,7 +257,7 @@ nav.tabs svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1
 #intro{position:fixed;inset:0;z-index:200;background:transparent;transition:opacity .7s ease,visibility .7s}
 #intro.gone{opacity:0;visibility:hidden;pointer-events:none}
 #intro svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-#intro .cap{position:absolute;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(24px + env(safe-area-inset-bottom,0px));font:300 12px Roboto,Arial,sans-serif;letter-spacing:.08em;color:#15100c;opacity:0}
+#intro .cap{position:absolute;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(24px + env(safe-area-inset-bottom,0px));font:300 12px Roboto,Arial,sans-serif;letter-spacing:.08em;color:#f3e8d8;opacity:0}
 #intro .skip{position:absolute;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 22px;font:300 15px Roboto,Arial,sans-serif;letter-spacing:.08em;cursor:pointer;z-index:2}
 #intro .skip:hover,#intro .skip:focus-visible{background:#15100c;border-color:#15100c;color:#f3e8d8;outline:none}
 html.introing,html.introing body{overflow:hidden}
@@ -296,17 +296,13 @@ html.introing,html.introing body{overflow:hidden}
 <div id="intro" role="img" aria-label="Coffee Gus·To concept logo intro">
 <svg id="istage" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs>
-<radialGradient id="ibg" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#4a4a4a"/><stop offset="1" stop-color="#262626"/></radialGradient>
+<radialGradient id="ibg" cx="50%" cy="46%" r="78%"><stop offset="0" stop-color="#2b1a10"/><stop offset=".6" stop-color="#150d08"/><stop offset="1" stop-color="#090504"/></radialGradient><radialGradient id="ibnG" cx="36%" cy="28%" r="85%"><stop offset="0" stop-color="#d08443"/><stop offset=".42" stop-color="#7d3b15"/><stop offset="1" stop-color="#26110a"/></radialGradient><radialGradient id="ibnGl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff5200" stop-opacity=".5"/><stop offset=".6" stop-color="#ff5200" stop-opacity=".16"/><stop offset="1" stop-color="#ff5200" stop-opacity="0"/></radialGradient>
 <mask id="islit" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/><path d="M77 125C97 113 83 93 103 79" stroke="#000" stroke-width="5.5" fill="none" stroke-linecap="round"/></mask>
-<g id="ibeanDef"><ellipse rx="22" ry="34" transform="rotate(35)" fill="#fff"/><path d="M-12 -20 C6 -8 -6 8 12 20" stroke="#4a4a4a" stroke-width="4.5" fill="none" stroke-linecap="round"/></g>
 <g id="iutDef" fill="#fff"><g transform="rotate(-35)"><ellipse cy="-24" rx="11" ry="16"/><rect x="-3.5" y="-10" width="7" height="46" rx="3.5"/></g><g transform="rotate(35)"><rect x="-3" y="-8" width="6" height="44" rx="3"/><rect x="-11" y="-32" width="22" height="6" rx="3"/><rect x="-11" y="-32" width="4" height="26" rx="2"/><rect x="-2" y="-32" width="4" height="26" rx="2"/><rect x="7" y="-32" width="4" height="26" rx="2"/></g></g>
 <mask id="icrack" maskUnits="userSpaceOnUse" x="-200" y="-200" width="4400" height="4400"><rect x="-200" y="-200" width="4400" height="4400" fill="#fff"/><path id="icrackP" d="M0 0" fill="#000"/></mask>
 </defs>
 <g id="iall" mask="url(#icrack)">
 <rect id="ibgr" width="1920" height="1080" fill="url(#ibg)"/>
-<circle id="iflood" r="0" fill="#ff5200"/>
-<g id="iwords" font-family="Montserrat,Arial,sans-serif" font-weight="800" fill="#fff"></g><g id="isp"></g>
-<use id="ibean0" href="#ibeanDef" opacity="0"/>
 <g id="icam">
  <g id="igrid" opacity="0" fill="none" stroke="#f3e8d8" stroke-width="1.5"></g>
  <g id="idia"><g transform="translate(-972,-577)" fill="none" stroke="#ff5200" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"><path id="ipA" d="M915 640L722 834L472 580L722 335L1225 834L1475 580L1215 322L1085 452"/><path id="ipB" d="M985 385L1145 545"/></g></g>
@@ -315,9 +311,10 @@ html.introing,html.introing body{overflow:hidden}
   <rect id="ibar" x="120" y="74" width="62" height="27.5" fill="currentColor"/>
   <g id="ibean" mask="url(#islit)"><ellipse cx="90" cy="102" rx="21" ry="32" transform="rotate(30 90 102)" fill="currentColor"/></g>
  </g></g>
- <g id="ianc" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#f3e8d8"></g>
- <g id="iwm" font-family="Montserrat,Arial,sans-serif" font-weight="800" fill="#15100c"></g>
- <text id="itag" font-family="Roboto,Arial,sans-serif" font-weight="300" fill="#15100c" opacity="0">ESPRESSO ✕ KITCHEN</text>
+ <g id="iwm" font-family="Montserrat,Arial,sans-serif" font-weight="800" fill="#f3e8d8"></g>
+ <text id="itag" font-family="Roboto,Arial,sans-serif" font-weight="300" fill="#f3e8d8" opacity="0">ESPRESSO ✕ KITCHEN</text>
+ <circle id="ipulse" r="8" fill="none" stroke="#ff5200" stroke-width="3" opacity="0"/>
+ <g id="ibn" opacity="0"><circle r="58" fill="url(#ibnGl)"/><ellipse rx="22" ry="34" fill="url(#ibnG)" stroke="#ff8a3d" stroke-opacity=".5" stroke-width=".9"/><ellipse cx="-8" cy="-12" rx="5.5" ry="13" transform="rotate(14 -8 -12)" fill="#ffd2a0" opacity=".22"/><path id="ibnSlit" d="M0 -33C-8 -17 8 -4 0 8C-6 18 5 26 0 33" fill="none" stroke="#120702" stroke-width="4.6" stroke-linecap="round"/></g>
 </g>
 <use id="iut" href="#iutDef" opacity="0"/>
 </g>
@@ -520,51 +517,44 @@ function letters(str,size,x,y,mid,par,ls){
   svg.removeChild(m);return {els:out,w:tw};
 }
 function run(){
-  var k=P?2.3:2.6,fk=P?1.35:1.15;
-  var arc=$('#iarc'),bar=$('#ibar'),bean=$('#ibean'),mk=$('#imk'),grid=$('#igrid'),anc=$('#ianc'),cam=$('#icam'),tag=$('#itag'),flood=$('#iflood'),cap=document.getElementById('icap');
-  var X=function(x){return cx+(x-100)*k},Y=function(y){return cy+(y-100)*k};
-  // words (draft flow)
-  var wsz=P?124:150,words=$('#iwords');
-  var wc=letters('COFFEE',wsz,cx,cy-30,true,words),wg=letters('GUSTO',wsz,cx,cy+wsz*.9,true,words);
-  var all=wc.els.concat(wg.els);
-  all.forEach(function(t,i){var bx=parseFloat(t.getAttribute('x')),by=parseFloat(t.getAttribute('y'));gsap.set(t,{y:-H,opacity:0,svgOrigin:bx+' '+by})});
-  // sparkles
-  var sp=$('#isp'),spk=[[-310,-170,.9],[290,-140,.7],[250,60,1],[-270,150,.8],[0,-250,.6],[340,-20,.55]].map(function(a,i){var p=el('path',{d:'M0-24Q0 0 24 0Q0 0 0 24Q0 0-24 0Q0 0 0-24Z',fill:i%2?'#fff':'#ff5200'},sp);gsap.set(p,{x:cx+a[0]*(P?.7:1),y:cy+a[1]*(P?.9:1),scale:0,svgOrigin:'0 0'});return [p,a[2]]});
-  // construction grid
+  var k=P?2.3:2.6,fk=P?1.35:1.15,dX=P?0:1,dY=P?1:0;
+  var arc=$('#iarc'),bar=$('#ibar'),bean=$('#ibean'),mk=$('#imk'),grid=$('#igrid'),cam=$('#icam'),tag=$('#itag'),cap=document.getElementById('icap'),wm=$('#iwm'),bn=$('#ibn'),pulse=$('#ipulse'),slit=$('#ibnSlit');
+  var Y=function(y){return cy+(y-100)*k};
+  // faint blueprint grid
   el('line',{x1:0,y1:cy,x2:W,y2:cy},grid);el('line',{x1:cx,y1:0,x2:cx,y2:H},grid);
   [50,66,82].forEach(function(r,i){el('circle',{cx:cx,cy:cy,r:r*k,'stroke-dasharray':i==1?'6 8':'none','opacity':i==1?1:.7},grid)});
   el('line',{x1:cx-90*k,y1:Y(74),x2:cx+90*k,y2:Y(74),'stroke-dasharray':'4 8'},grid);
   el('line',{x1:cx-90*k,y1:Y(100),x2:cx+90*k,y2:Y(100),'stroke-dasharray':'4 8'},grid);
-  // anchors
-  var pts=[[137.9,45.9,'A'],[100,34,'B'],[34,100,'C'],[100,166,'D'],[166,100,'E'],[182,74,'F']],ancs=pts.map(function(p){var g=el('g',{},anc);el('circle',{cx:X(p[0]),cy:Y(p[1]),r:7,fill:'#262626',stroke:'#f3e8d8','stroke-width':2},g);var t=el('text',{x:X(p[0])+14,y:Y(p[1])-12},g);t.textContent=p[2]+' '+p[0].toFixed(1)+', '+p[1].toFixed(1);gsap.set(g,{opacity:0});return g});
   // lockup geometry
-  var fsz=P?70:104,wm=$('#iwm'),wmEl,lx,ly,tgtX,tgtY,tx,ty,tmid;
+  var fsz=P?70:104,wmEl,tgtX,tgtY,tx,ty;
   var probe=letters('COFFEE GUS·TO',fsz,0,0,false,svg,2);probe.els.forEach(function(t){svg.removeChild(t)});var tw=probe.w;
-  if(P){tgtX=cx;tgtY=cy-170;tx=cx-tw/2;ty=cy+170;tmid=true}
-  else{var mw=200*fk,gap=46,tot=mw+gap+tw,x0=cx-tot/2;tgtX=x0+mw/2;tgtY=cy;tx=x0+mw+gap;ty=cy+fsz*.15;tmid=false}
+  if(P){tgtX=cx;tgtY=cy-170;tx=cx-tw/2;ty=cy+170}
+  else{var mw=200*fk,gap=46,tot=mw+gap+tw,x0=cx-tot/2;tgtX=x0+mw/2;tgtY=cy;tx=x0+mw+gap;ty=cy+fsz*.15}
   wmEl=letters('COFFEE GUS·TO',fsz,tx,ty,false,wm,2);
   wmEl.els.forEach(function(t){gsap.set(t,{opacity:0,y:fsz*.9})});
   var dotEl=wmEl.els[wmEl.els.length-3]; // the middle dot
+  var bx=parseFloat(dotEl.getAttribute('x')),by=ty-fsz*.34,sB=.62*fsz/68;
+  gsap.set(dotEl,{svgOrigin:bx+' '+by});
+  gsap.set(bn,{x:bx,y:by,scale:0,svgOrigin:'0 0',opacity:0});
+  gsap.set(pulse,{attr:{cx:bx,cy:by}});
   var tagx=P?cx:tx,tagy=P?ty+78:ty+fsz*.95+10;
-  tag.setAttribute('x',tagx);tag.setAttribute('y',tagy);tag.setAttribute('font-size',P?30:30);tag.setAttribute('letter-spacing',10);tag.setAttribute('text-anchor',P?'middle':'start');
+  tag.setAttribute('x',tagx);tag.setAttribute('y',tagy);tag.setAttribute('font-size',30);tag.setAttribute('letter-spacing',10);tag.setAttribute('text-anchor',P?'middle':'start');
   // initial states
   var L=arc.getTotalLength();
   gsap.set(arc,{strokeDasharray:L,strokeDashoffset:L});
   gsap.set(bar,{transformBox:'fill-box',transformOrigin:'100% 50%',scaleX:0});
   gsap.set(bean,{transformBox:'fill-box',transformOrigin:'50% 50%',y:-230,rotation:-50,opacity:0});
-  gsap.set(mk,{x:cx,y:cy,scale:k,svgOrigin:'0 0',opacity:1});
+  gsap.set(mk,{x:cx,y:cy,scale:k,svgOrigin:'0 0',opacity:0});
   gsap.set(cam,{svgOrigin:cx+' '+cy});
-  gsap.set(flood,{attr:{cx:cx,cy:cy}});
-  gsap.set('#ibean0',{x:cx,y:H+140,scale:1,rotation:0,svgOrigin:'0 0',opacity:0});
   var pA=$('#ipA'),pB=$('#ipB'),dia=$('#idia'),ds=.5,LA=pA.getTotalLength(),LB=pB.getTotalLength();
   gsap.set(dia,{x:cx,y:cy,scale:ds,svgOrigin:'0 0'});
-  gsap.set(pA,{strokeDasharray:LA,strokeDashoffset:LA});gsap.set(pB,{strokeDasharray:LB,strokeDashoffset:LB});
+  gsap.set([pA,pB],{opacity:0});gsap.set(pA,{strokeDasharray:LA,strokeDashoffset:LA});gsap.set(pB,{strokeDasharray:LB,strokeDashoffset:LB});
   var DX=function(q){return cx+(q.x-972)*ds},DY=function(q){return cy+(q.y-577)*ds};
   var s0=pA.getPointAtLength(0);gsap.set('#iut',{x:DX(s0),y:DY(s0),scale:0,svgOrigin:'0 0',opacity:0});
   var pr={a:0,b:0};
   function penA(){var q=pA.getPointAtLength(pr.a*LA);gsap.set('#iut',{x:DX(q),y:DY(q)});gsap.set(pA,{strokeDashoffset:LA*(1-pr.a)})}
   function penB(){var q=pB.getPointAtLength(pr.b*LB);gsap.set('#iut',{x:DX(q),y:DY(q)});gsap.set(pB,{strokeDashoffset:LB*(1-pr.b)})}
-  var R=Math.hypot(W,H);
+  // crack
   var NP=18,ys=[],prof=[],off=[],jl=[],jr=[];
   for(var i=0;i<=NP;i++){var y=-60+(H+120)*i/NP;ys.push(y);prof.push(.4+.6*Math.pow(Math.max(0,1-Math.abs(y-cy)/(H/2+60)),1.3));off.push(Math.sin(i*1.9)*(P?14:22));jl.push((Math.random()*2-1)*(P?26:38));jr.push((Math.random()*2-1)*(P?26:38))}
   var crackP=$('#icrackP'),ck={t:0},WM=W*2.9;
@@ -573,56 +563,53 @@ function run(){
     for(i=NP;i>=0;i--){var x2=cx+off[i]*a+(t*WM*prof[i]/2+2)+jr[i]*a;d+='L'+x2.toFixed(1)+' '+ys[i].toFixed(1)}
     crackP.setAttribute('d',d+'Z')}
   var hero=document.querySelector('.walk .stage');
-  var bits=[];for(var b=0;b<12;b++){var be=el('ellipse',{rx:8+Math.random()*14,ry:12+Math.random()*20,cx:cx,cy:cy+(Math.random()*2-1)*H*.3,fill:b%3?'#3a1a0b':'#ff5200'},$('#ibits'));gsap.set(be,{opacity:0});bits.push(be)}
-  var bx=tgtX+(90-100)*fk,by=tgtY+(102-100)*fk;
+  var bits=[];for(var b=0;b<14;b++){var be=el('ellipse',{rx:5+Math.random()*10,ry:8+Math.random()*14,cx:cx,cy:cy+(Math.random()*2-1)*H*.28,fill:b%3?'#5a2a10':'#ff5200'},$('#ibits'));gsap.set(be,{opacity:0});bits.push(be)}
+  var S=Math.min(.62*H/(68*sB),.5*W/(44*sB));
   tl=gsap.timeline({onComplete:finish});
-  // 1. draft: letters drop in with squash, sparkles
-  all.forEach(function(t,i){var s=i*.07;tl.set(t,{opacity:1},s).to(t,{y:0,duration:.3,ease:'power2.in'},s).to(t,{scaleY:.55,scaleX:1.28,duration:.08,ease:'power1.out'},s+.3).to(t,{scaleY:1.18,scaleX:.9,duration:.1,ease:'power1.out'},s+.38).to(t,{scaleX:1,scaleY:1,duration:.55,ease:'elastic.out(1,.35)'},s+.48)});
-  spk.forEach(function(a,i){tl.to(a[0],{scale:a[1]*1.3,rotation:90,duration:.5,ease:'back.out(3)'},.6+i*.1).to(a[0],{scale:0,duration:.3,ease:'power2.in'},1.7+i*.04)});
-  // 2. bean rolls in, becomes spoon and fork
-  tl.set('#ibean0',{opacity:1},1.5).to('#ibean0',{y:cy,rotation:360,duration:.8,ease:'power2.out'},1.5)
-    .to(all,{opacity:0,duration:.45,ease:'power2.in'},2.0)
-    .to('#ibean0',{scale:0,opacity:0,duration:.25,ease:'power2.in'},2.3)
-    .set('#iut',{opacity:1},2.3).to('#iut',{scale:1.1,duration:.35,ease:'back.out(2)'},2.3)
-  // 3. the pen draws the owner's diamond logo
-    .to(grid,{opacity:.16,duration:.6},2.3)
-    .to(pr,{a:1,duration:1.15,ease:'power1.inOut',onUpdate:penA},2.7)
-    .to(pr,{b:1,duration:.3,ease:'power1.inOut',onUpdate:penB},3.85)
-    .to('#iut',{scale:0,opacity:0,duration:.3,ease:'power2.in'},4.2)
-    .to(cam,{scale:1.05,duration:2.2,ease:'power1.inOut'},2.7)
-  // 4. the diamond turns into the new mark, built on the blueprint
-    .to(dia,{rotation:-90,scale:ds*.55,opacity:0,duration:.75,ease:'power2.in'},4.6)
-    .to(grid,{opacity:.28,duration:.5},4.6)
-    .to(arc,{strokeDashoffset:0,duration:.9,ease:'power2.inOut'},4.7)
-    .to(ancs,{opacity:1,duration:.25,stagger:.18},4.8)
-    .to(bar,{scaleX:1,duration:.4,ease:'power3.out'},5.55)
-    .to(bean,{opacity:1,duration:.1},5.85)
-    .to(bean,{y:0,rotation:0,duration:.75,ease:'bounce.out'},5.85)
-  // 5. flood to orange, mark turns roast, camera pushes in
-    .to(ancs,{opacity:0,duration:.3},6.4)
-    .to(flood,{attr:{r:R},duration:.85,ease:'power3.in'},6.7)
-    .to(grid,{opacity:0,duration:.4},6.8)
-    .to(mk,{color:'#15100c',duration:.3},7.2)
-    .to(cam,{scale:1.35,duration:.9,ease:'power2.in'},6.7)
-  // 6. pull back to the lockup, letters rise, tagline spreads
-    .to(cam,{scale:1,duration:1.1,ease:'power3.inOut'},7.6)
-    .to(mk,{x:tgtX,y:tgtY,scale:fk,duration:1.1,ease:'power3.inOut'},7.6)
-    .to(wmEl.els,{opacity:1,y:0,duration:.6,ease:'power3.out',stagger:.04},8.1)
-    .to(dotEl,{scale:1.5,duration:.18,yoyo:true,repeat:1,svgOrigin:(parseFloat(dotEl.getAttribute('x')))+' '+ty},8.95)
-    .to(tag,{opacity:1,duration:.5},8.8).to(tag,{attr:{'letter-spacing':24},duration:1.2,ease:'power2.out'},8.8)
-    .to(cap,{opacity:1,duration:.6},9.3)
-  // 7. cinematic dive into the bean, its slit becomes the crack, the page shows through
-    .to([tag,cap],{opacity:0,duration:.35},9.9)
-    .to('#i_skip',{opacity:0,duration:.3},10.4)
-    .set(cam,{svgOrigin:bx+' '+by},9.9)
-    .to(cam,{scale:38,duration:1.4,ease:'power3.in'},9.9)
-    .to(ck,{t:1,duration:1.3,ease:'power2.in',onUpdate:crack},10.9)
-    .fromTo(hero,{scale:1.22,transformOrigin:'50% 50%'},{scale:1,duration:1.9,ease:'power3.out',clearProps:'transform'},10.9)
-    .to(bits,{opacity:1,duration:.1,stagger:.02},11)
-    .to(bits,{x:function(i){return (i%2?1:-1)*(260+Math.random()*700)},y:function(){return (Math.random()*2-1)*260},rotation:function(){return Math.random()*540-270},duration:1.3,ease:'power2.out',stagger:.02},11)
-    .to(bits,{opacity:0,duration:.5},11.7)
-    .to({},{duration:.3},12.4);
-  tl.timeScale(1.25);
+  // 1. quiet start: blueprint fades in, the spoon and fork draw the owner's diamond
+  tl.to(grid,{opacity:.14,duration:.9,ease:'power1.out'},0)
+    .set('#iut',{opacity:1},.5).to('#iut',{scale:1.1,duration:.5,ease:'back.out(2)'},.5)
+    .set(pA,{opacity:1},1).to(pr,{a:1,duration:1.6,ease:'power1.inOut',onUpdate:penA},1)
+    .set(pB,{opacity:1},2.55).to(pr,{b:1,duration:.4,ease:'power1.inOut',onUpdate:penB},2.55)
+    .to('#iut',{scale:0,opacity:0,duration:.35,ease:'power2.in'},2.95)
+  // 2. the diamond turns into the G, built on the grid
+    .to(dia,{rotation:-90,scale:ds*.55,opacity:0,duration:.8,ease:'power2.in'},3.2)
+    .to(grid,{opacity:.26,duration:.5},3.2)
+    .set(mk,{opacity:1},3.45).to(arc,{strokeDashoffset:0,duration:1,ease:'power2.inOut'},3.5)
+    .to(bar,{scaleX:1,duration:.45,ease:'power3.out'},4.3)
+    .to(bean,{opacity:1,duration:.1},4.7)
+    .to(bean,{y:0,rotation:0,duration:.8,ease:'bounce.out'},4.7)
+    .to(grid,{opacity:0,duration:.5},5.5)
+  // 3. the G steps back, the name rises
+    .to(mk,{x:tgtX-dX*130,y:tgtY-dY*130,scale:fk,duration:1,ease:'power3.inOut'},5.6)
+    .to(wmEl.els,{opacity:1,y:0,duration:.7,ease:'power3.out',stagger:.05},6.3)
+    .to(tag,{opacity:.85,duration:.6},7)
+    .to(tag,{attr:{'letter-spacing':24},duration:1.4,ease:'power2.out'},7)
+    .to(cap,{opacity:.55,duration:.6},7.2)
+  // 4. the G bumps into the words, everything wobbles and settles
+    .to(mk,{x:tgtX+dX*22,y:tgtY+dY*22,duration:.3,ease:'power3.in'},7.4)
+    .to([wm,tag],{x:dX*16,y:dY*16,duration:.1,ease:'power2.out'},7.7)
+    .to([wm,tag],{x:0,y:0,duration:.9,ease:'elastic.out(1,.3)'},7.8)
+    .to(mk,{x:tgtX,y:tgtY,duration:.9,ease:'elastic.out(1,.4)'},7.7)
+  // 5. the middle dot turns into a coffee bean
+    .to(dotEl,{scale:0,duration:.25,ease:'power2.in'},8.7)
+    .set(bn,{opacity:1},8.8)
+    .to(bn,{scale:sB,duration:.8,ease:'elastic.out(1.1,.45)'},8.8)
+    .fromTo(pulse,{attr:{r:8},opacity:.9,immediateRender:false},{attr:{r:fsz*1.4},opacity:0,duration:1,ease:'power2.out'},8.85)
+  // 6. camera glides to the bean; the rest fades
+    .to([mk,wm,tag,cap],{opacity:0,duration:.5,ease:'power1.in'},9.6)
+    .to('#i_skip',{opacity:0,duration:.3},10)
+    .set(cam,{svgOrigin:bx+' '+by},9.6)
+    .to(cam,{scale:S,x:cx-bx,y:cy-by,duration:1.5,ease:'power3.inOut'},9.6)
+  // 7. the slit glows, cracks open and the page shows through (Coffee Breaks style)
+    .to(slit,{attr:{stroke:'#ff6a1a'},duration:.25},11)
+    .to(ck,{t:1,duration:1.3,ease:'power2.in',onUpdate:crack},11.25)
+    .fromTo(hero,{scale:1.22,transformOrigin:'50% 50%'},{scale:1,duration:1.9,ease:'power3.out',clearProps:'transform'},11.25)
+    .to(bits,{opacity:1,duration:.1,stagger:.02},11.35)
+    .to(bits,{x:function(i){return (i%2?1:-1)*(240+Math.random()*700)},y:function(){return (Math.random()*2-1)*260},rotation:function(){return Math.random()*540-270},duration:1.3,ease:'power2.out',stagger:.02},11.35)
+    .to(bits,{opacity:0,duration:.5},12.05)
+    .to({},{duration:.3},12.7);
+  tl.timeScale(1.1);
 }
 var go=Promise.all([document.fonts.load('800 150px Montserrat','COFFEE GUSTO'),document.fonts.load('300 30px Roboto','ESPRESSO')]).catch(function(){});
 Promise.race([go,new Promise(function(r){setTimeout(r,2500)})]).then(function(){return document.fonts.ready}).then(run);
